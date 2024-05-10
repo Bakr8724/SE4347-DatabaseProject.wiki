@@ -385,7 +385,7 @@ chooses their courses/major.
 # ER Diagram
 ![ER Diagram](https://github.com/Bakr8724/SE4347-DatabaseProject/blob/main/ER-Diagram.png)
 # Schema Diagram
-
+![Schema Diagram](https://github.com/Bakr8724/SE4347-DatabaseProject/blob/main/Schema%20Diagram.png)
 # MySQL Tables
 
 # Implementation Details
