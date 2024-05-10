@@ -383,7 +383,7 @@ chooses their courses/major.
 * Primary Key: StudentID, FK_SSN
 
 # ER Diagram
-
+![ER Diagram](https://github.com/Bakr8724/SE4347-DatabaseProject/blob/main/ER-Diagram.png)
 # Schema Diagram
 
 # MySQL Tables
