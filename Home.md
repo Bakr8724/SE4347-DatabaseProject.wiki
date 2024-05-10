@@ -7,3 +7,11 @@ Utilization of entity-relationships (ER) modeling, this project provides a clear
 \
 The database is populated with realistic data representing typical university courses, faculty, departments, and class schedules.
 
+# Table of Contents
+1. Project Overview
+2. Entity Definition
+3. Entity Dictionary
+4. ER Diagram
+5. Schema Diagram
+6. MySQL Tables
+7. Implementation Details
